@@ -1,0 +1,16 @@
+.DS_Store
+*.local
+*.bak
+*.backup
+*.tmp
+
+# Never commit secrets into this public repo.
+.env
+.env.*
+!.env.example
+secrets/
+private/
+*.pem
+*.key
+id_rsa*
+id_ed25519*
